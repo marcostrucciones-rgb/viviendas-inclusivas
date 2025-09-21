@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Andino Constructora — especialistas en bioconstrucción para los desfavorecidos. Vivienda digna en guadua/bambú con modelo inclusivo de pago con trabajo." />
+  <title>Andino Constructora — Bioconstrucción Inclusiva (POUR)</title>
+  <!-- Tailwind via CDN for quick static hosting -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Accesibilidad extra */
+    .sr-only:not(:focus):not(:active) { 
+      position: absolute; 
+      width: 1px; height: 1px; 
+      padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0);
+      white-space: nowrap; border: 0; 
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+    :focus-visible { outline: 2px solid #facc15; outline-offset: 2px; }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-gray-900">
+  <!-- Skip link -->
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-yellow-300 focus:text-black focus:px-4 focus:py-2 focus:rounded">
+    Saltar al contenido principal
+  </a>
+
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3" aria-label="Navegación principal">
+      <a href="#inicio" class="flex items-center gap-2">
+        <span aria-hidden="true" class="inline-block w-8 h-8 rounded-lg bg-emerald-700"></span>
+        <span class="font-bold text-lg">Andino Constructora</span>
+        <span class="sr-only">Especialistas en bioconstrucción para los desfavorecidos</span>
+      </a>
+      <ul class="flex flex-wrap items-center gap-4 text-sm">
+        <li><a class="hover:underline px-1" href="#modelo">Modelo</a></li>
+        <li><a class="hover:underline px-1" href="#proceso">Proceso</a></li>
+        <li><a class="hover:underline px-1" href="#viviendas">Viviendas</a></li>
+        <li><a class="hover:underline px-1" href="#aporta">Aporta</a></li>
+        <li><a class="hover:underline px-1" href="#impacto">Impacto</a></li>
+        <li><a class="hover:underline px-1" href="#faq">FAQ</a></li>
+        <li><a class="hover:underline px-1" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" aria-labelledby="t-inicio" class="bg-emerald-800 text-white">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 px-4 py-16">
+      <div>
+        <h1 id="t-inicio" class="text-3xl md:text-5xl font-extrabold leading-tight">
+          Vivienda digna en guadua, inclusiva y sostenible
+        </h1>
+        <p class="mt-4 text-lg md:text-xl max-w-prose">
+          Construimos casas asequibles con bambú/guadua para familias de bajos ingresos.
+          Integramos a las personas a la cadena de valor: pueden aportar trabajo como forma de pago.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#modelo" class="inline-flex items-center justify-center rounded-xl bg-yellow-400 text-black font-semibold px-5 py-3">
+            Conoce el modelo
+          </a>
+          <a href="#aplica" class="inline-flex items-center justify-center rounded-xl border border-white/70 px-5 py-3">
+            Postúlate
+          </a>
+        </div>
+        <p class="mt-6 text-sm text-white/90 max-w-prose">
+          Contraste verificado y foco visible para accesibilidad. Animaciones reducidas si el usuario lo prefiere.
+        </p>
+      </div>
+      <figure class="bg-white/10 rounded-2xl p-4">
+        <img
+          src="https://placehold.co/800x500?text=Casa+sostenible+en+guadua"
+          alt="Ilustración de una vivienda sostenible en guadua con cubierta verde"
+          class="w-full h-auto rounded-xl"
+        />
+        <figcaption class="sr-only">Casa prototipo con ventilación cruzada, cubierta verde y paneles solares.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <main id="contenido" class="max-w-7xl mx-auto px-4">
+    <!-- Modelo -->
+    <section id="modelo" aria-labelledby="t-modelo" class="py-16 border-b">
+      <h2 id="t-modelo" class="text-2xl md:text-3xl font-bold">Modelo de negocio inclusivo</h2>
+      <p class="mt-3 max-w-prose">
+        El déficit habitacional en América Latina y Colombia exige soluciones robustas y escalables.
+        Andino Constructora diseña y levanta viviendas de guadua con materiales locales, a bajo costo y alto desempeño bioclimático.
+        El esquema de pago combina un costo reducido con la participación de las familias en actividades de autoconstrucción formalmente guiadas, como forma de pago por horas.
+      </p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6" role="list">
+        <article class="rounded-2xl border p-5">
+          <h3 class="font-semibold text-lg">Bioconstrucción profesional</h3>
+          <p class="mt-2 text-sm text-gray-700">Guadua/bambú, tierra y madera local; confort térmico, ventilación cruzada y captación pluvial.</p>
+        </article>
+        <article class="rounded-2xl border p-5">
+          <h3 class="font-semibold text-lg">Pago con trabajo</h3>
+          <p class="mt-2 text-sm text-gray-700">Horas de mano de obra no especializada se registran y descuentan del valor total de la vivienda.</p>
+        </article>
+        <article class="rounded-2xl border p-5">
+          <h3 class="font-semibold text-lg">Acompañamiento social</h3>
+          <p class="mt-2 text-sm text-gray-700">Capacitaciones, seguridad en obra, y formación en mantenimiento y propiedad.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" aria-labelledby="t-proceso" class="py-16 border-b">
+      <h2 id="t-proceso" class="text-2xl md:text-3xl font-bold">¿Cómo funciona?</h2>
+      <ol class="mt-6 grid md:grid-cols-4 gap-6 list-decimal list-inside">
+        <li class="rounded-xl border p-4">
+          <h3 class="font-semibold">Postulación</h3>
+          <p class="text-sm mt-2">Familias registran ingresos y condiciones de vulnerabilidad.</p>
+        </li>
+        <li class="rounded-xl border p-4">
+          <h3 class="font-semibold">Selección</h3>
+          <p class="text-sm mt-2">Priorización con criterios objetivos y transparentes.</p>
+        </li>
+        <li class="rounded-xl border p-4">
+          <h3 class="font-semibold">Formación</h3>
+          <p class="text-sm mt-2">Talleres de autoconstrucción segura y gestión comunitaria.</p>
+        </li>
+        <li class="rounded-xl border p-4">
+          <h3 class="font-semibold">Construcción</h3>
+          <p class="text-sm mt-2">Obra acompañada por profesionales; registro de horas.</p>
+        </li>
+      </ol>
+      <p class="mt-4 text-sm text-gray-700">Todos los pasos son accesibles con lector de pantalla y teclado. Los botones tienen foco y tamaño adecuados.</p>
+    </section>
+
+    <!-- Viviendas -->
+    <section id="viviendas" aria-labelledby="t-viviendas" class="py-16 border-b">
+      <h2 id="t-viviendas" class="text-2xl md:text-3xl font-bold">Viviendas en guadua</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6" role="list">
+        <article class="rounded-2xl border overflow-hidden">
+          <img src="https://placehold.co/600x360?text=N%C3%BAcleo+36+m%C2%B2" alt="Render esquemático del modelo Núcleo 36 m²" class="w-full h-auto" />
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Núcleo 36 m²</h3>
+            <p class="text-sm text-gray-700 mt-1">Sala-comedor, 1 alcoba, baño seco/convencional adaptable.</p>
+          </div>
+        </article>
+        <article class="rounded-2xl border overflow-hidden">
+          <img src="https://placehold.co/600x360?text=Ampliable+54+m%C2%B2" alt="Render esquemático del modelo Ampliable 54 m²" class="w-full h-auto" />
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Ampliable 54 m²</h3>
+            <p class="text-sm text-gray-700 mt-1">2 alcobas, cubierta verde, captación pluvial y solar FV.</p>
+          </div>
+        </article>
+        <article class="rounded-2xl border overflow-hidden">
+          <img src="https://placehold.co/600x360?text=Progresiva+72+m%C2%B2" alt="Render esquemático del modelo Progresiva 72 m²" class="w-full h-auto" />
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Progresiva 72 m²</h3>
+            <p class="text-sm text-gray-700 mt-1">3 alcobas, módulo flexible para comercio o taller.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Aporta -->
+    <section id="aporta" aria-labelledby="t-aporta" class="py-16 border-b">
+      <h2 id="t-aporta" class="text-2xl md:text-3xl font-bold">Aporta con trabajo o donaciones</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <article class="rounded-2xl border p-6">
+          <h3 class="font-semibold">Familias beneficiarias</h3>
+          <p class="mt-2 text-sm">Aportan horas de trabajo registradas digitalmente y validadas en obra. Las horas reducen el costo total.</p>
+          <ul class="mt-3 list-disc list-inside text-sm text-gray-700">
+            <li>Tarifa orientativa por hora: <span class="font-medium">$X</span> (según región)</li>
+            <li>Seguro y equipo de protección provistos</li>
+            <li>Capacitación previa obligatoria</li>
+          </ul>
+        </article>
+        <article class="rounded-2xl border p-6">
+          <h3 class="font-semibold">Aliados/donantes</h3>
+          <p class="mt-2 text-sm">Financia materiales, módulos solares o becas de formación.</p>
+          <a href="#contacto" class="mt-3 inline-flex items-center justify-center rounded-xl bg-emerald-700 text-white px-5 py-3">Quiero apoyar</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Impacto -->
+    <section id="impacto" aria-labelledby="t-impacto" class="py-16 border-b">
+      <h2 id="t-impacto" class="text-2xl md:text-3xl font-bold">Impacto medible</h2>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6" role="list">
+        <div class="rounded-2xl border p-6 text-center" aria-label="Indicador Familias">
+          <p class="text-3xl font-extrabold">+1,000</p>
+          <p class="mt-1 text-sm text-gray-700">Familias</p>
+        </div>
+        <div class="rounded-2xl border p-6 text-center" aria-label="Indicador Horas valoradas">
+          <p class="text-3xl font-extrabold">+250k</p>
+          <p class="mt-1 text-sm text-gray-700">Horas valoradas</p>
+        </div>
+        <div class="rounded-2xl border p-6 text-center" aria-label="Indicador CO2 evitado">
+          <p class="text-3xl font-extrabold">-40%</p>
+          <p class="mt-1 text-sm text-gray-700">CO₂ evitado</p>
+        </div>
+        <div class="rounded-2xl border p-6 text-center" aria-label="Indicador Empleo local">
+          <p class="text-3xl font-extrabold">+1,500</p>
+          <p class="mt-1 text-sm text-gray-700">Empleo local</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="t-faq" class="py-16 border-b">
+      <h2 id="t-faq" class="text-2xl md:text-3xl font-bold">Preguntas frecuentes</h2>
+      <details class="mt-4 rounded-xl border p-4">
+        <summary class="font-semibold cursor-pointer px-1">¿Cómo se valida el aporte de trabajo?</summary>
+        <p class="mt-2 text-sm">Con registro diario, verificado por supervisión técnica y firmado por la familia.</p>
+      </details>
+      <details class="mt-3 rounded-xl border p-4">
+        <summary class="font-semibold cursor-pointer px-1">¿Las viviendas cumplen norma?</summary>
+        <p class="mt-2 text-sm">Sí, se diseñan con estándares estructurales y bioclimáticos y se formaliza su legalización.</p>
+      </details>
+    </section>
+
+    <!-- Postulación -->
+    <section id="aplica" aria-labelledby="t-aplica" class="py-16 border-b">
+      <h2 id="t-aplica" class="text-2xl md:text-3xl font-bold">Postúlate</h2>
+      <p class="mt-2 max-w-prose">Completa el formulario. Los campos obligatorios se marcan y tienen mensajes claros de error.</p>
+      <form class="mt-6 grid md:grid-cols-2 gap-6" aria-describedby="ayuda-form" action="#" method="post">
+        <div>
+          <label for="nombre" class="block text-sm font-medium">Nombre completo <span aria-hidden="true">*</span></label>
+          <input id="nombre" name="nombre" type="text" required class="mt-1 w-full rounded-xl border px-3 py-2" />
+        </div>
+        <div>
+          <label for="correo" class="block text-sm font-medium">Correo electrónico <span aria-hidden="true">*</span></label>
+          <input id="correo" name="correo" type="email" required class="mt-1 w-full rounded-xl border px-3 py-2" />
+        </div>
+        <div>
+          <label for="ingresos" class="block text-sm font-medium">Ingresos mensuales (COP)</label>
+          <input id="ingresos" name="ingresos" type="number" class="mt-1 w-full rounded-xl border px-3 py-2" />
+        </div>
+        <div>
+          <label for="ciudad" class="block text-sm font-medium">Ciudad/Municipio</label>
+          <input id="ciudad" name="ciudad" type="text" class="mt-1 w-full rounded-xl border px-3 py-2" />
+        </div>
+        <div class="md:col-span-2">
+          <label for="mensaje" class="block text-sm font-medium">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" class="mt-1 w-full rounded-xl border px-3 py-2"></textarea>
+        </div>
+        <p id="ayuda-form" class="md:col-span-2 text-sm text-gray-700">Tus datos se usan únicamente para evaluar la postulación.</p>
+        <div class="md:col-span-2 flex items-center gap-3">
+          <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-emerald-700 text-white px-5 py-3">Enviar</button>
+          <a href="#contacto" class="underline">¿Necesitas ayuda?</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" aria-labelledby="t-contacto" class="py-16">
+      <h2 id="t-contacto" class="text-2xl md:text-3xl font-bold">Contacto</h2>
+      <address class="not-italic mt-4 grid sm:grid-cols-2 gap-6">
+        <div class="rounded-2xl border p-6">
+          <h3 class="font-semibold">Andino Constructora</h3>
+          <p class="text-sm mt-1">Especialistas en bioconstrucción para los desfavorecidos.</p>
+          <p class="text-sm mt-2">Email: <a class="underline" href="mailto:hola@andino.co">hola@andino.co</a></p>
+          <p class="text-sm">Tel: <a class="underline" href="tel:+573001112233">+57 300 111 2233</a></p>
+        </div>
+        <iframe title="Mapa de ubicación" class="rounded-2xl border w-full h-64" src="https://www.openstreetmap.org/export/embed.html?bbox=-74.1%2C4.6%2C-74.0%2C4.7&layer=mapnik"></iframe>
+      </address>
+    </section>
+  </main>
+
+  <footer class="mt-8 border-t">
+    <div class="max-w-7xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <p>© <span id="year"></span> Andino Constructora • Accesibilidad primero (POUR)</p>
+      <ul class="flex flex-wrap gap-4" aria-label="Enlaces de políticas">
+        <li><a class="underline" href="#">Privacidad</a></li>
+        <li><a class="underline" href="#">Términos</a></li>
+        <li><a class="underline" href="#inicio">Ir arriba</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Año dinámico, no bloquea accesibilidad
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
